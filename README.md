@@ -1,5 +1,7 @@
 # The length of the network spanning k random points in the Poisson line SIRSN
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24273127](https://doi.org/10.5281/zenodo.24273127) (all versions).
 
 Place k independent uniform points in a square of area k and join every pair by its route in a scale-invariant random spatial network (SIRSN). Aldous (Electron. J. Probab. 19 (2014); Open Problem 35 in Section 8.4.3 of arXiv:1204.0817v1) asked for a proof that the expected length of the union of these routes is asymptotic to ℓk, where ℓ is the mean length per unit area of the network on a unit-rate Poisson process.
